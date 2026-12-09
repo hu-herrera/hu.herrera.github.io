@@ -74,8 +74,6 @@ $doc.add_PrintPage({
   Section 'Proyectos destacados'
   $g.DrawString('Financiera Pacifico - Simulador WAN empresarial',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$script:y+=12
   Wrap 'Simulador interactivo de una WAN de 23 sedes con redundancia inalambrica, comparacion MPLS y recuperacion de rutas. hu-herrera.github.io/fina/' $small (New-Object Drawing.SolidBrush($ink)) 0 11
-  $g.DrawString('Auditoria de seguridad web - aplicacion Flask',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$script:y+=12
-  Wrap 'Identificacion y correccion documentada de fallos de inyeccion de comandos, XSS, CSRF, contrasenas sin salt y consola debug/RCE usando OWASP ZAP y Burp Suite.' $small (New-Object Drawing.SolidBrush($ink)) 0 11
   $g.DrawString('Sistemas IoT y automatizacion',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$script:y+=12
   Wrap 'Proyectos con Python, Arduino y Raspberry Pi, incluyendo sensores, automatizacion y paneles locales.' $small (New-Object Drawing.SolidBrush($ink)) 0 11
 })
