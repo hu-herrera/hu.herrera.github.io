@@ -24,7 +24,7 @@ $doc.add_PrintPage({
   $small=New-Object Drawing.Font('Arial',7.7,[Drawing.FontStyle]::Regular)
   $x=50; $script:y=42; $w=727
   $g.DrawString('HUGO EDUARDO HERRERA INOSTROZA',$title,(New-Object Drawing.SolidBrush($blue)), $x,$script:y); $script:y+=30
-  $g.DrawString('Egresado de Ingenieria en Redes y Telecomunicaciones | Redes - soporte TI - ciberseguridad',$sub,(New-Object Drawing.SolidBrush($muted)),$x,$script:y); $script:y+=18
+  $g.DrawString('Etapa final de Ingenieria en Redes y Telecomunicaciones | Redes - soporte TI - ciberseguridad',$sub,(New-Object Drawing.SolidBrush($muted)),$x,$script:y); $script:y+=18
   $g.DrawString('Santiago, Chile  |  +56 9 6580 1184  |  hu.herrera@outlook.com',$small,(New-Object Drawing.SolidBrush($ink)),$x,$script:y); $script:y+=14
   $g.DrawString('cv-hh.pages.dev  |  linkedin.com/in/hugo-herrera-redes  |  github.com/hu-herrera',$small,(New-Object Drawing.SolidBrush($teal)),$x,$script:y); $script:y+=24
 
@@ -54,7 +54,7 @@ $doc.add_PrintPage({
   }
 
   Section 'Perfil profesional'
-  Wrap 'Egresado de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
+  Wrap 'Estudiante en etapa final de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
   $script:y+=3
 
   Section 'Competencias tecnicas'
@@ -67,7 +67,7 @@ $doc.add_PrintPage({
   Job 'Practica de soporte TI y redes - 180 horas' 'RH Rental Arriendo de Maquinarias SpA - Santiago' 'Jun-Jul 2026' @('Despliegue de routers, switches y puntos de acceso; cableado estructurado y organizacion de racks.','Aplicacion de controles perimetrales y de acceso, monitoreo de conectividad y soporte TI nivel 1 y 2.')
 
   Section 'Formacion'
-  $g.DrawString('Ingenieria en Redes y Telecomunicaciones - Duoc UC',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$g.DrawString('Egresado',$small,(New-Object Drawing.SolidBrush($muted)),$x+$w-100,$script:y);$script:y+=13
+  $g.DrawString('Ingenieria en Redes y Telecomunicaciones - Duoc UC',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$g.DrawString('Etapa final',$small,(New-Object Drawing.SolidBrush($muted)),$x+$w-100,$script:y);$script:y+=13
   Wrap 'Proyecto de titulo aprobado; practica profesional pendiente. Formacion Cisco Networking Academy: CCNA, CCNP Enterprise, CyberOps y DevNet.' $small (New-Object Drawing.SolidBrush($ink)) 0 11
   $g.DrawString('Tecnico en Administracion de Redes y Telecomunicaciones - Duoc UC',$bold,(New-Object Drawing.SolidBrush($blue)),$x,$script:y);$script:y+=14
 
