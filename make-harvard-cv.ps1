@@ -54,13 +54,13 @@ $doc.add_PrintPage({
   }
 
   Section 'Perfil profesional'
-  Wrap 'Estudiante en etapa final de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
+  Wrap 'Estudiante en etapa final de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux. Puedo desarrollar distintos tipos de software, desde juegos y herramientas hasta automatizaciones de infraestructura, usando IA como apoyo y entregando codigo probado, seguro y documentado.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
   $script:y+=3
 
   Section 'Competencias tecnicas'
   Wrap 'Redes: switching, VLAN, ACL, STP, EtherChannel, HSRP, OSPF, WAN/MPLS, Wi-Fi, Packet Tracer y GNS3' $body (New-Object Drawing.SolidBrush($ink)) 0 12
   Wrap 'Ciberseguridad: OWASP ZAP, Burp Suite, Nmap, Wireshark, IPsec, segmentacion, hardening y firewalls' $body (New-Object Drawing.SolidBrush($ink)) 0 12
-  Wrap 'Sistemas y desarrollo: Linux, Git, Python, Bash, PHP, JavaScript, HTML/CSS, WordPress y cPanel' $body (New-Object Drawing.SolidBrush($ink)) 0 12
+  Wrap 'Sistemas y desarrollo: Linux, Git, Python, Bash, PHP, JavaScript, HTML/CSS, WordPress, cPanel y desarrollo asistido por IA' $body (New-Object Drawing.SolidBrush($ink)) 0 12
 
   Section 'Experiencia'
   Job 'Soporte tecnico y seguridad web' 'BlackShark Studios - proyecto breve' 'Oct 2026' @('Diagnostico de incidencias en sitios web y entornos Linux; revision de rendimiento, configuracion y seguridad.','Mantenimiento de WordPress, PHP, cPanel y Linux; actualizacion de PHP y correccion de incompatibilidades.','Aplicacion de hardening, cabeceras HTTP, reglas de firewall y ajustes de servidor.')
