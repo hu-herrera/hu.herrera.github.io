@@ -54,7 +54,7 @@ $doc.add_PrintPage({
   }
 
   Section 'Perfil profesional'
-  Wrap 'Estudiante en etapa final de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux. Puedo desarrollar distintos tipos de software, desde juegos y herramientas hasta automatizaciones de infraestructura, usando IA como apoyo y entregando codigo probado, seguro y documentado.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
+  Wrap 'Estudiante en etapa final de Ingenieria en Redes y Telecomunicaciones en Duoc UC. Todos los ramos y el proyecto de titulo estan aprobados; solo queda completar la practica profesional. Formacion en CCNA, CCNP Enterprise, CyberOps y DevNet, con experiencia en soporte TI, redes, infraestructura, seguridad web y Linux. Desarrollo software y automatizaciones en distintos lenguajes, y realizo analisis de seguridad ofensiva y defensiva en entornos autorizados. Utilizo IA local como apoyo para prototipar, probar, revisar y documentar soluciones con rapidez.' $body (New-Object Drawing.SolidBrush($ink)) 0 12
   $script:y+=3
 
   Section 'Competencias tecnicas'
